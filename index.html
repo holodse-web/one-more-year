@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet">
+<meta name="theme-color" content="#170e29">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; script-src 'self' blob:; connect-src 'self'; media-src blob:; img-src blob: data:; font-src blob:; style-src 'unsafe-inline'">
+<link rel="icon" href="data:,">
+<title>С днём рождения!</title>
+<style>
+ body{margin:0;background:#170e29}
+ #opening{position:fixed;inset:0;z-index:100;display:grid;place-content:center;justify-items:center;gap:22px;color:#fff7e9;font:600 17px/1.48 Arial, sans-serif;text-align:center;padding:32px;background:radial-gradient(ellipse at 50% 130%,#bc4764,#42203f 40%,#170e29 83%)}
+ #opening p{margin:0;max-width:28em}
+ #opening svg{width:56px;color:#ffd17d;filter:drop-shadow(0 2px 15px #ffb18e56)}
+ #again{font:inherit;border:0;cursor:pointer;color:#170e29;background:#fff7e9;border-radius:40px;padding:13px 26px}
+ #again[hidden]{display:none}
+ #opening.rest{opacity:0;transition:opacity .35s ease;pointer-events:none}
+ .choices [disabled]{cursor:progress;min-width:12.5em}
+ .phoneCover #saveCover[aria-disabled="true"]{pointer-events:none;opacity:.6}
+</style></head>
+<body><main id="opening">
+<svg aria-hidden="true" viewBox="0 0 64 64" fill="currentColor"><path d="M32 1c0 0 1 15 8 22s23 9 23 9-16 2-23 9-8 22-8 22-2-15-9-22S1 32 1 32s15-2 22-9S32 1 32 1Z"/></svg>
+<p id="message" role="status">Открываю открытку…</p>
+<button id="again" hidden>Повторить</button>
+<noscript>Открой ссылку в браузере с поддержкой JavaScript.</noscript>
+</main><script src="open.js"></script></body></html>
